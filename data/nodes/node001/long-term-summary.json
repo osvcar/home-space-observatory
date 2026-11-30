@@ -2,37 +2,37 @@
   "node": "NODE 001",
   "name": "Atmospheric Monitoring Station",
   "launch_date_local": "2026-05-25",
-  "updated_utc": "2026-11-30T21:21:06.308601+00:00",
+  "updated_utc": "2026-11-30T23:19:12.262050+00:00",
   "month": {
     "label": "CURRENT_MONTH",
-    "records": 211,
+    "records": 1,
     "temperature": {
-      "min_c": -6,
-      "min_time_local": "2026-11-29 02:28:56",
-      "max_c": 16,
-      "max_time_local": "2026-11-01 02:25:08",
-      "delta_c": 22,
-      "thermal_drop_c": 19
+      "min_c": -3,
+      "min_time_local": "2026-12-01 00:18:26",
+      "max_c": -3,
+      "max_time_local": "2026-12-01 00:18:26",
+      "delta_c": 0,
+      "thermal_drop_c": 0
     },
     "wind": {
-      "max_gust_kmh": 25,
-      "max_gust_time_local": "2026-11-15 15:28:15"
+      "max_gust_kmh": 10,
+      "max_gust_time_local": "2026-12-01 00:18:26"
     },
     "pressure": {
-      "min_hpa": 965.46,
-      "min_time_local": "2026-11-18 08:41:35",
-      "max_hpa": 1021.0,
-      "max_time_local": "2026-11-28 21:25:12",
+      "min_hpa": 1014.56,
+      "min_time_local": "2026-12-01 00:18:26",
+      "max_hpa": 1014.56,
+      "max_time_local": "2026-12-01 00:18:26",
       "trend": "STABLE"
     },
     "uv": {
-      "max_index": 2.0,
-      "max_time_local": "2026-11-04 10:51:54"
+      "max_index": 0.0,
+      "max_time_local": "2026-12-01 00:18:26"
     }
   },
   "year": {
     "label": "CURRENT_YEAR",
-    "records": 3606,
+    "records": 3607,
     "temperature": {
       "min_c": -6,
       "min_time_local": "2026-11-29 02:28:56",
@@ -50,7 +50,7 @@
       "min_time_local": "2026-11-18 08:41:35",
       "max_hpa": 1022.35,
       "max_time_local": "2026-10-19 10:44:40",
-      "trend": "RISING"
+      "trend": "STABLE"
     },
     "uv": {
       "max_index": 9.0,
@@ -59,7 +59,7 @@
   },
   "since_launch": {
     "label": "SINCE_LAUNCH",
-    "records": 3538,
+    "records": 3539,
     "temperature": {
       "min_c": -6,
       "min_time_local": "2026-11-29 02:28:56",
