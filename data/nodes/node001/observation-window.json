@@ -3,9 +3,9 @@
   "name": "Atmospheric Monitoring Station",
   "window": "LAST_12_HOURS",
   "window_hours": 12,
-  "updated_utc": "2026-12-05T07:31:00.155935+00:00",
-  "start_utc": "2026-12-04T19:29:57+00:00",
-  "end_utc": "2026-12-05T07:29:57Z",
+  "updated_utc": "2026-12-05T13:34:53.854275+00:00",
+  "start_utc": "2026-12-05T01:33:43+00:00",
+  "end_utc": "2026-12-05T13:33:43Z",
   "condensation": {
     "spread_c": 0,
     "state": "CRITICAL",
@@ -17,14 +17,14 @@
     ]
   },
   "label": "OBSERVATION_WINDOW",
-  "records": 4,
+  "records": 3,
   "temperature": {
-    "min_c": 1,
-    "min_time_local": "2026-12-04 23:56:28",
+    "min_c": 0,
+    "min_time_local": "2026-12-05 14:33:43",
     "max_c": 1,
-    "max_time_local": "2026-12-04 23:56:28",
-    "delta_c": 0,
-    "thermal_drop_c": 0
+    "max_time_local": "2026-12-05 05:16:16",
+    "delta_c": 1,
+    "thermal_drop_c": 1
   },
   "wind": {
     "max_gust_kmh": 3,
@@ -34,11 +34,11 @@
     "min_hpa": 1019.3,
     "min_time_local": "2026-12-05 05:16:16",
     "max_hpa": 1019.98,
-    "max_time_local": "2026-12-04 23:56:28",
+    "max_time_local": "2026-12-05 08:29:57",
     "trend": "STABLE"
   },
   "uv": {
     "max_index": 0.0,
-    "max_time_local": "2026-12-04 23:56:28"
+    "max_time_local": "2026-12-05 05:16:16"
   }
 }
