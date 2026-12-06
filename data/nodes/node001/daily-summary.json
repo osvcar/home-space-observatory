@@ -2,16 +2,16 @@
   "node": "NODE 001",
   "name": "Atmospheric Monitoring Station",
   "date_local": "2026-12-06",
-  "updated_utc": "2026-12-06T03:33:50.824653+00:00",
+  "updated_utc": "2026-12-06T11:13:38.213370+00:00",
   "label": "CALENDAR_DAY",
-  "records": 2,
+  "records": 3,
   "temperature": {
-    "min_c": 0,
-    "min_time_local": "2026-12-06 03:44:00",
+    "min_c": -1,
+    "min_time_local": "2026-12-06 12:12:37",
     "max_c": 0,
     "max_time_local": "2026-12-06 03:44:00",
-    "delta_c": 0,
-    "thermal_drop_c": 0
+    "delta_c": 1,
+    "thermal_drop_c": 1
   },
   "wind": {
     "max_gust_kmh": 6,
