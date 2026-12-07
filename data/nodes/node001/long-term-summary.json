@@ -2,17 +2,17 @@
   "node": "NODE 001",
   "name": "Atmospheric Monitoring Station",
   "launch_date_local": "2026-05-25",
-  "updated_utc": "2026-12-07T02:27:24.030052+00:00",
+  "updated_utc": "2026-12-07T10:14:36.537972+00:00",
   "month": {
     "label": "CURRENT_MONTH",
-    "records": 27,
+    "records": 28,
     "temperature": {
       "min_c": -5,
       "min_time_local": "2026-12-02 08:55:38",
       "max_c": 3,
       "max_time_local": "2026-12-04 16:53:06",
       "delta_c": 8,
-      "thermal_drop_c": 3
+      "thermal_drop_c": 4
     },
     "wind": {
       "max_gust_kmh": 13,
@@ -32,14 +32,14 @@
   },
   "year": {
     "label": "CURRENT_YEAR",
-    "records": 3633,
+    "records": 3634,
     "temperature": {
       "min_c": -6,
       "min_time_local": "2026-11-29 02:28:56",
       "max_c": 70,
       "max_time_local": "2026-10-12 20:03:14",
       "delta_c": 76,
-      "thermal_drop_c": 70
+      "thermal_drop_c": 71
     },
     "wind": {
       "max_gust_kmh": 33,
@@ -59,14 +59,14 @@
   },
   "since_launch": {
     "label": "SINCE_LAUNCH",
-    "records": 3565,
+    "records": 3566,
     "temperature": {
       "min_c": -6,
       "min_time_local": "2026-11-29 02:28:56",
       "max_c": 70,
       "max_time_local": "2026-10-12 20:03:14",
       "delta_c": 76,
-      "thermal_drop_c": 70
+      "thermal_drop_c": 71
     },
     "wind": {
       "max_gust_kmh": 33,
