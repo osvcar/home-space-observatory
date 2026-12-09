@@ -2,25 +2,25 @@
   "node": "NODE 001",
   "name": "Atmospheric Monitoring Station",
   "launch_date_local": "2026-05-25",
-  "updated_utc": "2026-12-09T08:00:45.943180+00:00",
+  "updated_utc": "2026-12-09T21:27:36.003918+00:00",
   "month": {
     "label": "CURRENT_MONTH",
-    "records": 37,
+    "records": 38,
     "temperature": {
       "min_c": -5,
       "min_time_local": "2026-12-02 08:55:38",
-      "max_c": 7,
-      "max_time_local": "2026-12-08 13:37:19",
-      "delta_c": 12,
-      "thermal_drop_c": 7
+      "max_c": 70,
+      "max_time_local": "2026-12-09 22:26:48",
+      "delta_c": 75,
+      "thermal_drop_c": 0
     },
     "wind": {
       "max_gust_kmh": 21,
       "max_gust_time_local": "2026-12-08 13:37:19"
     },
     "pressure": {
-      "min_hpa": 999.66,
-      "min_time_local": "2026-12-09 08:59:46",
+      "min_hpa": 989.16,
+      "min_time_local": "2026-12-09 22:26:48",
       "max_hpa": 1020.66,
       "max_time_local": "2026-12-04 08:02:40",
       "trend": "FALLING"
@@ -32,14 +32,14 @@
   },
   "year": {
     "label": "CURRENT_YEAR",
-    "records": 3643,
+    "records": 3644,
     "temperature": {
       "min_c": -6,
       "min_time_local": "2026-11-29 02:28:56",
       "max_c": 70,
       "max_time_local": "2026-10-12 20:03:14",
       "delta_c": 76,
-      "thermal_drop_c": 70
+      "thermal_drop_c": 0
     },
     "wind": {
       "max_gust_kmh": 33,
@@ -59,14 +59,14 @@
   },
   "since_launch": {
     "label": "SINCE_LAUNCH",
-    "records": 3575,
+    "records": 3576,
     "temperature": {
       "min_c": -6,
       "min_time_local": "2026-11-29 02:28:56",
       "max_c": 70,
       "max_time_local": "2026-10-12 20:03:14",
       "delta_c": 76,
-      "thermal_drop_c": 70
+      "thermal_drop_c": 0
     },
     "wind": {
       "max_gust_kmh": 33,
@@ -77,7 +77,7 @@
       "min_time_local": "2026-11-18 08:41:35",
       "max_hpa": 1022.35,
       "max_time_local": "2026-10-19 10:44:40",
-      "trend": "RISING"
+      "trend": "FALLING"
     },
     "uv": {
       "max_index": 9.0,

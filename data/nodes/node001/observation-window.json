@@ -3,12 +3,12 @@
   "name": "Atmospheric Monitoring Station",
   "window": "LAST_12_HOURS",
   "window_hours": 12,
-  "updated_utc": "2026-12-09T08:00:45.942108+00:00",
-  "start_utc": "2026-12-08T19:59:46+00:00",
-  "end_utc": "2026-12-09T07:59:46Z",
+  "updated_utc": "2026-12-09T21:27:36.002367+00:00",
+  "start_utc": "2026-12-09T09:26:48+00:00",
+  "end_utc": "2026-12-09T21:26:48Z",
   "condensation": {
-    "spread_c": 1,
-    "state": "HIGH",
+    "spread_c": 79,
+    "state": "LOW",
     "states": [
       "LOW",
       "MODERATE",
@@ -17,28 +17,28 @@
     ]
   },
   "label": "OBSERVATION_WINDOW",
-  "records": 4,
+  "records": 1,
   "temperature": {
-    "min_c": 0,
-    "min_time_local": "2026-12-09 07:17:10",
-    "max_c": 4,
-    "max_time_local": "2026-12-08 22:48:16",
-    "delta_c": 4,
-    "thermal_drop_c": 4
+    "min_c": 70,
+    "min_time_local": "2026-12-09 22:26:48",
+    "max_c": 70,
+    "max_time_local": "2026-12-09 22:26:48",
+    "delta_c": 0,
+    "thermal_drop_c": 0
   },
   "wind": {
-    "max_gust_kmh": 11,
-    "max_gust_time_local": "2026-12-08 22:48:16"
+    "max_gust_kmh": 0,
+    "max_gust_time_local": "2026-12-09 22:26:48"
   },
   "pressure": {
-    "min_hpa": 999.66,
-    "min_time_local": "2026-12-09 08:59:46",
-    "max_hpa": 1003.05,
-    "max_time_local": "2026-12-08 22:48:16",
-    "trend": "FALLING"
+    "min_hpa": 989.16,
+    "min_time_local": "2026-12-09 22:26:48",
+    "max_hpa": 989.16,
+    "max_time_local": "2026-12-09 22:26:48",
+    "trend": "STABLE"
   },
   "uv": {
     "max_index": 0.0,
-    "max_time_local": "2026-12-08 22:48:16"
+    "max_time_local": "2026-12-09 22:26:48"
   }
 }
