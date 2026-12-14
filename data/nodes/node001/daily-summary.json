@@ -2,9 +2,9 @@
   "node": "NODE 001",
   "name": "Atmospheric Monitoring Station",
   "date_local": "2026-12-14",
-  "updated_utc": "2026-12-14T06:06:18.802563+00:00",
+  "updated_utc": "2026-12-14T07:43:42.583893+00:00",
   "label": "CALENDAR_DAY",
-  "records": 1,
+  "records": 2,
   "temperature": {
     "min_c": 70,
     "min_time_local": "2026-12-14 07:05:53",
@@ -20,9 +20,9 @@
   "pressure": {
     "min_hpa": 996.61,
     "min_time_local": "2026-12-14 07:05:53",
-    "max_hpa": 996.61,
-    "max_time_local": "2026-12-14 07:05:53",
-    "trend": "STABLE"
+    "max_hpa": 997.63,
+    "max_time_local": "2026-12-14 08:42:50",
+    "trend": "RISING"
   },
   "uv": {
     "max_index": 0.0,
