@@ -2,9 +2,9 @@
   "node": "NODE 001",
   "name": "Atmospheric Monitoring Station",
   "date_local": "2026-12-20",
-  "updated_utc": "2026-12-20T00:03:08.931961+00:00",
+  "updated_utc": "2026-12-20T00:10:24.336420+00:00",
   "label": "CALENDAR_DAY",
-  "records": 1,
+  "records": 2,
   "temperature": {
     "min_c": 70,
     "min_time_local": "2026-12-20 01:02:29",
