@@ -3,9 +3,9 @@
   "name": "Atmospheric Monitoring Station",
   "window": "LAST_12_HOURS",
   "window_hours": 12,
-  "updated_utc": "2026-12-29T12:20:24.212136+00:00",
-  "start_utc": "2026-12-29T00:20:09+00:00",
-  "end_utc": "2026-12-29T12:20:09Z",
+  "updated_utc": "2026-12-29T12:54:10.402205+00:00",
+  "start_utc": "2026-12-29T00:53:47+00:00",
+  "end_utc": "2026-12-29T12:53:47Z",
   "condensation": {
     "spread_c": 79,
     "state": "LOW",
@@ -17,7 +17,7 @@
     ]
   },
   "label": "OBSERVATION_WINDOW",
-  "records": 3,
+  "records": 4,
   "temperature": {
     "min_c": 70,
     "min_time_local": "2026-12-29 04:58:08",
