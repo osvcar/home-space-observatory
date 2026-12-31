@@ -1,31 +1,31 @@
 {
   "node": "NODE 001",
   "name": "Atmospheric Monitoring Station",
-  "date_local": "2026-12-31",
-  "updated_utc": "2026-12-31T18:16:30.712313+00:00",
+  "date_local": "2027-01-01",
+  "updated_utc": "2026-12-31T23:44:27.012072+00:00",
   "label": "CALENDAR_DAY",
-  "records": 6,
+  "records": 1,
   "temperature": {
     "min_c": 70,
-    "min_time_local": "2026-12-31 04:00:14",
+    "min_time_local": "2027-01-01 00:43:50",
     "max_c": 70,
-    "max_time_local": "2026-12-31 04:00:14",
+    "max_time_local": "2027-01-01 00:43:50",
     "delta_c": 0,
     "thermal_drop_c": 0
   },
   "wind": {
     "max_gust_kmh": 0,
-    "max_gust_time_local": "2026-12-31 04:00:14"
+    "max_gust_time_local": "2027-01-01 00:43:50"
   },
   "pressure": {
-    "min_hpa": 979.68,
-    "min_time_local": "2026-12-31 19:13:24",
-    "max_hpa": 983.41,
-    "max_time_local": "2026-12-31 04:00:14",
-    "trend": "FALLING"
+    "min_hpa": 981.38,
+    "min_time_local": "2027-01-01 00:43:50",
+    "max_hpa": 981.38,
+    "max_time_local": "2027-01-01 00:43:50",
+    "trend": "STABLE"
   },
   "uv": {
     "max_index": 0.0,
-    "max_time_local": "2026-12-31 04:00:14"
+    "max_time_local": "2027-01-01 00:43:50"
   }
 }
