@@ -2,10 +2,10 @@
   "node": "NODE 001",
   "name": "Atmospheric Monitoring Station",
   "launch_date_local": "2026-05-25",
-  "updated_utc": "2027-01-01T20:56:58.490718+00:00",
+  "updated_utc": "2027-01-02T01:37:13.239844+00:00",
   "month": {
     "label": "CURRENT_MONTH",
-    "records": 8,
+    "records": 9,
     "temperature": {
       "min_c": 70,
       "min_time_local": "2027-01-01 00:43:50",
@@ -19,8 +19,8 @@
       "max_gust_time_local": "2027-01-01 00:43:50"
     },
     "pressure": {
-      "min_hpa": 973.59,
-      "min_time_local": "2027-01-01 21:55:52",
+      "min_hpa": 966.48,
+      "min_time_local": "2027-01-02 02:36:08",
       "max_hpa": 981.38,
       "max_time_local": "2027-01-01 00:43:50",
       "trend": "FALLING"
@@ -32,7 +32,7 @@
   },
   "year": {
     "label": "CURRENT_YEAR",
-    "records": 8,
+    "records": 9,
     "temperature": {
       "min_c": 70,
       "min_time_local": "2027-01-01 00:43:50",
@@ -46,8 +46,8 @@
       "max_gust_time_local": "2027-01-01 00:43:50"
     },
     "pressure": {
-      "min_hpa": 973.59,
-      "min_time_local": "2027-01-01 21:55:52",
+      "min_hpa": 966.48,
+      "min_time_local": "2027-01-02 02:36:08",
       "max_hpa": 981.38,
       "max_time_local": "2027-01-01 00:43:50",
       "trend": "FALLING"
@@ -59,7 +59,7 @@
   },
   "since_launch": {
     "label": "SINCE_LAUNCH",
-    "records": 3729,
+    "records": 3730,
     "temperature": {
       "min_c": -6,
       "min_time_local": "2026-11-29 02:28:56",
